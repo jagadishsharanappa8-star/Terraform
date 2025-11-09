@@ -1,0 +1,9 @@
+provider "aws" {
+    region = "us-east-1"
+}
+
+resource "aws_s3_bucket" "myDewdemobucket" {
+    bucket = "my-demo-bucket-898989"
+    acl = "private"
+  
+}
